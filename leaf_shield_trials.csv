@@ -1,0 +1,6 @@
+Trial ID,Date,Rainfall (mm/hr),Slope (degrees),Leaf Coverage (%),Barrier Type,Runoff Volume (mL),Soil Moisture (%),Turbidity Voltage (V),Soil Loss (g),Data Source
+TRIAL-001,2026-11-22,180.0,30.0,0,Bare Soil,410.0,52.0,2.22,6.0,Measured
+TRIAL-002,2026-11-22,180.0,30.0,25,Leaf Barrier,365.0,64.0,2.25,5.2,Measured
+TRIAL-003,2026-11-22,180.0,30.0,50,Leaf Barrier,320.0,72.0,2.29,4.3,Measured
+TRIAL-004,2026-11-22,180.0,30.0,75,Leaf Barrier,275.0,84.0,2.31,3.4,Measured
+TRIAL-005,2026-11-22,180.0,30.0,100,Leaf Barrier,235.0,88.0,2.32,2.5,Measured
