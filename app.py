@@ -182,7 +182,7 @@ if uploaded_file is not None:
     if st.sidebar.button("Load Uploaded CSV", type="primary"):
         try:
             new_df = pd.read_csv(uploaded_file)
-            new_def.columns = new_def.columns.str.strip()
+            new_df.columns = new_df.columns.str.strip()
             new_df = new_df.dropna(how="all")
             missing_cols = [c for c in COLUMNS if c not in new_df.columns]
             if missing_cols:
