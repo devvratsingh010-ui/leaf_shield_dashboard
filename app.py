@@ -170,16 +170,36 @@ def generate_demo_data():
     return pd.DataFrame(rows, columns=COLUMNS)
 
 
+
 # ---------------------------------------
 # SIDEBAR
 # ---------------------------------------
 st.sidebar.title("🍃 Leaf Shield Controls")
 st.sidebar.write("Dashboard Settings")
 
+uploaded_file = st.sidebar.file_uploader("Upload Your Experiment CSV", type=["csv"])
+if uploaded_file is not None:
+    if st.sidebar.button("Load Uploaded CSV", type="primary"):
+        try:
+            new_df = pd.read_csv(uploaded_file)
+            missing_cols = [c for c in COLUMNS if c not in new_df.columns]
+            if missing_cols:
+                st.sidebar.error(f"Missing columns: {', '.join(missing_cols)}")
+            else:
+                st.session_state.trials = new_df[COLUMNS]
+                save_data(st.session_state.trials)
+                st.sidebar.success(f"Loaded {len(new_df)} experiments from CSV!")
+                st.rerun()
+        except Exception as e:
+            st.sidebar.error(f"Error reading CSV: {e}")
+
+st.sidebar.markdown("---")
+
 if st.sidebar.button("Load Demonstration Data"):
     st.session_state.trials = generate_demo_data()
     save_data(st.session_state.trials)
     st.sidebar.success("Demo data loaded.")
+    st.rerun()
 
 if st.sidebar.button("Clear All Data"):
     st.session_state.trials = pd.DataFrame(columns=COLUMNS)
