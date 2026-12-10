@@ -75,13 +75,20 @@ p, label { color: #405b47; }
 }
 [data-testid="stDataFrame"] { border: 1px solid #c8ddc9; border-radius: 12px; }
 hr { border-color: #c8ddc9; }
-[data-testid="stAlert"] {
-    border-radius: 12px;
-    background-color: #e6f2e8 !important;
-    border: 1px solid #b5d4ba !important;
+[data-testid="stAlert"],
+[data-testid="stAlert"] > div,
+div[role="alert"] {
+    border-radius: 12px !important;
+    background-color: #e4f2e6 !important;
+    border: 1px solid #a8cfa9 !important;
+    color: #14452b !important;
 }
-[data-testid="stAlert"] p, [data-testid="stAlert"] * {
-    color: #174d32 !important;
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+div[role="alert"] p,
+div[role="alert"] span {
+    color: #14452b !important;
+    font-weight: 500 !important;
 }
 </style>
 """,
