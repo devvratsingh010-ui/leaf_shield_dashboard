@@ -75,7 +75,14 @@ p, label { color: #405b47; }
 }
 [data-testid="stDataFrame"] { border: 1px solid #c8ddc9; border-radius: 12px; }
 hr { border-color: #c8ddc9; }
-[data-testid="stAlert"] { border-radius: 12px; }
+[data-testid="stAlert"] {
+    border-radius: 12px;
+    background-color: #e6f2e8 !important;
+    border: 1px solid #b5d4ba !important;
+}
+[data-testid="stAlert"] p, [data-testid="stAlert"] * {
+    color: #174d32 !important;
+}
 </style>
 """,
     unsafe_allow_html=True,
