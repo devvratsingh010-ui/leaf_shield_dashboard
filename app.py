@@ -83,7 +83,7 @@ hr { border-color: #c8ddc9; }
 
 st.markdown(
     """
-<h1 style="text-align:center;">🍃 LEAF SHIELD</h1>
+<h1 style="text-align:center;">🖕 LEAF SHIELD</h1>
 <p style="text-align:center; font-size:17px; color:#52745a;">
 Smart Leaf-Based Soil Erosion Monitoring, Analysis & Prediction System
 </p>
