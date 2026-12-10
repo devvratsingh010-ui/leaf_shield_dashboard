@@ -15,7 +15,7 @@ import streamlit as st
 # PAGE CONFIGURATION (must be first Streamlit command)
 # ---------------------------------------
 st.set_page_config(
-    page_title="Leaf Shield Dashboard", page_icon="🍃", layout="wide"
+    page_title="Leaf Shield Dashboard", page_icon="🖕", layout="wide"
 )
 
 # ---------------------------------------
